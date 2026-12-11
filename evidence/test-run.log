@@ -1,0 +1,32 @@
+# FrameQC local verification — 2026-12-11T09:03:28Z
+
+$ gno version
+gno version: v1.8.0
+$ gnokey version
+gnokey version: v1.8.0
+GNOROOT=/home/hatch/workspace/gnome-tavern/toolchain/gno-src (sparse v1.8.0 checkout: gnovm/stdlibs + gnovm/tests/stdlibs)
+
+$ gno fmt -w ./...
+fmt exit:0
+$ gno fmt -diff ./...
+fmt-diff exit:0
+$ gno lint ./...
+lint exit:0
+$ gno test -v ./...
+=== RUN   TestRegisterWorkValidation
+--- PASS: TestRegisterWorkValidation (0.00s)
+--- GAS:  10433614
+=== RUN   TestReviewRules
+--- PASS: TestReviewRules (0.00s)
+--- GAS:  1812341
+=== RUN   TestAveragesAndOverall
+--- PASS: TestAveragesAndOverall (0.00s)
+--- GAS:  2986035
+=== RUN   TestLeaderboardOrder
+--- PASS: TestLeaderboardOrder (0.00s)
+--- GAS:  4304753
+=== RUN   TestRender
+--- PASS: TestRender (0.00s)
+--- GAS:  17770669
+ok      . 	2.02s
+test exit:0

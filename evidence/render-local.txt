@@ -1,0 +1,15 @@
+# gnodev local Render check — 2026-12-11T09:04:20Z
+
+## HTTP status
+GET http://127.0.0.1:18888/r/frameqc -> 200
+
+## Page title
+<title>FrameQC — AI Video Quality Attestation - gno.land</title>
+
+## Render("") via gnokey query vm/qeval (local dev chain, no key)
+height: 0
+data: ("# FrameQC — AI Video Quality Attestation\n\nEvery work below is pinned by its content hash, and every score is recorded on-chain by its reviewer. Works are judged on four dimensions, each 0-100: **composition**, **color**, **lighting** and **motion** (dynamic fluency). The overall score is the mean of the four. Authors cannot review their own work, and each reviewer scores a work exactly once — the leaderboard cannot be quietly edited afterwards.\n\nNo works registered yet. Register the first one with `RegisterWork`.\n" string)
+
+## WorkCount() via qeval
+height: 0
+data: (0 int)

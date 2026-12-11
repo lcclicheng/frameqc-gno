@@ -1,0 +1,14 @@
+# Gno toolchain / local chain state
+toolchain/
+gno-src/
+*.db
+gnodev.log
+
+# Keys & secrets — never commit
+*-key.txt
+*.mnemonic
+keybase/
+
+# Build / OS noise
+*.out
+.DS_Store
